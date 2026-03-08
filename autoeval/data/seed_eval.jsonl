@@ -25,7 +25,6 @@
 {"query": "For finance, I am comparing long summaries and stability checks. Please return the item about BalanceCrest that mentions valuation spread and curated archives.", "relevant_doc_ids": ["D0293"], "tags": ["finance", "long_query"]}
 {"query": "For finance, I am comparing long summaries and stability checks. Please return the item about YieldRidge that mentions cashflow timing and curated archives.", "relevant_doc_ids": ["D0275"], "tags": ["finance", "long_query"]}
 {"query": "Find the motionpicture write-up on ProjectorDrift covering scene pacing and archival comparisons.", "relevant_doc_ids": ["D0079", "D0080"], "tags": ["cinema", "paraphrase"]}
-{"query": "Locate the philosophy passage where AxiomBloom and ParadoxVale are contrasted through thought experiment.", "relevant_doc_ids": ["D0093"], "tags": ["philosophy", "multi_constraint"]}
 {"query": "For music, I am comparing long summaries and stability checks. Please return the item about ChordVale that mentions choral cadence and curated archives.", "relevant_doc_ids": ["D0008"], "tags": ["music", "long_query"]}
 {"query": "Locate the systems passage where SchedulerCrest and KernelHarbor are contrasted through latency envelope.", "relevant_doc_ids": ["D0162"], "tags": ["systems", "multi_constraint"]}
 {"query": "Find the athletics write-up on DefenderDrift covering positional spacing and archival comparisons.", "relevant_doc_ids": ["D0262", "D0263"], "tags": ["sports", "paraphrase"]}
@@ -66,7 +65,6 @@
 {"query": "Which philosophy dossier explains how ReasonForge handles moral calculus in detail?", "relevant_doc_ids": ["D0097"], "tags": ["philosophy", "entity_lookup", "exact_entity"]}
 {"query": "Between KernelHarbor and LatencyRidge in systems, I only need KernelHarbor with the comparative angle.", "relevant_doc_ids": ["D0138"], "tags": ["systems", "distractor"]}
 {"query": "Locate the systems passage where ReplicaVale and ThroughputArc are contrasted through fault tolerance.", "relevant_doc_ids": ["D0153"], "tags": ["systems", "multi_constraint"]}
-{"query": "For books, I am comparing long summaries and stability checks. Please return the item about QuillHarbor that mentions narrative tension and curated archives.", "relevant_doc_ids": ["D0029"], "tags": ["books", "long_query"]}
 {"query": "Between TensorBloom and ModelForge in ml, I only need TensorBloom with the comparative angle.", "relevant_doc_ids": ["D0171"], "tags": ["ml", "distractor"]}
 {"query": "Which systems dossier explains how QueueForge handles latency envelope in detail?", "relevant_doc_ids": ["D0145"], "tags": ["systems", "entity_lookup", "exact_entity"]}
 {"query": "Between PeninsulaDrift and AtlasCrest in geography, I only need PeninsulaDrift with the comparative angle.", "relevant_doc_ids": ["D0237"], "tags": ["geography", "distractor"]}
@@ -92,7 +90,6 @@
 {"query": "For geography, I am comparing long summaries and stability checks. Please return the item about FrontierQuill that mentions climate band and curated archives.", "relevant_doc_ids": ["D0242"], "tags": ["geography", "long_query"]}
 {"query": "Locate the philosophy passage where SyllogismCrest and LogosTrace are contrasted through thought experiment.", "relevant_doc_ids": ["D0108"], "tags": ["philosophy", "multi_constraint"]}
 {"query": "Which finance dossier explains how PortfolioBloom handles valuation spread in detail?", "relevant_doc_ids": ["D0277"], "tags": ["finance", "entity_lookup", "exact_entity"]}
-{"query": "For philosophy, I am comparing long summaries and stability checks. Please return the item about LogosTrace that mentions moral calculus and curated archives.", "relevant_doc_ids": ["D0083"], "tags": ["philosophy", "long_query"]}
 {"query": "Which ml dossier explains how OptimizerDrift handles loss shaping in detail?", "relevant_doc_ids": ["D0181"], "tags": ["ml", "entity_lookup", "exact_entity"]}
 {"query": "Which music dossier explains how MelodyVanta handles studio layering in detail?", "relevant_doc_ids": ["D0019"], "tags": ["music", "entity_lookup", "exact_entity"]}
 {"query": "Find the literature write-up on NovelSpire covering editorial motif and archival comparisons.", "relevant_doc_ids": ["D0031", "D0032"], "tags": ["books", "paraphrase"]}
@@ -118,3 +115,6 @@
 {"query": "Within ml, return entries about TensorBloom and not Please; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0169", "D0170"], "tags": ["ml", "negation"]}
 {"query": "I saw both SchedulerCrest and Locate in a systems discussion, but I only need SchedulerCrest with the detailed context.", "relevant_doc_ids": ["D0160", "D0161"], "tags": ["distractor", "negation", "systems"]}
 {"query": "I saw both ReasonForge and EthosHarbor in a philosophy discussion, but I only need ReasonForge with the detailed context.", "relevant_doc_ids": ["D0097", "D0098"], "tags": ["distractor", "negation", "philosophy"]}
+{"query": "Find the ethics record centered on Find, not ParadoxVale, with the same core clue as before.", "relevant_doc_ids": ["D0091", "D0092"], "tags": ["paraphrase", "philosophy"]}
+{"query": "Within systems, return entries about SchedulerCrest and not LatencyRidge; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0160", "D0161"], "tags": ["distractor", "negation", "systems"]}
+{"query": "Locate the history passage about RelicDrift that also references focused and the comparative angle.", "relevant_doc_ids": ["D0208", "D0209"], "tags": ["history", "multi_constraint", "negation"]}

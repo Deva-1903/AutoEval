@@ -1,0 +1,87 @@
+{
+  "accepted": true,
+  "added": 3,
+  "delta": 0.00022222222222223476,
+  "fitness": {
+    "cost_seconds": 2.0,
+    "dp_editable": 1.0,
+    "dp_holdout": 1.0,
+    "dp_total": 1.0,
+    "fitness": 0.7374175293305728,
+    "flakiness": 0.0,
+    "redundancy": 0.812912353347136
+  },
+  "iteration": 1,
+  "metrics": {
+    "editable": {
+      "bm25": {
+        "count": 120,
+        "mean_ndcg": 0.761043341440378,
+        "mean_recall": 0.9805555555555556
+      },
+      "hybrid": {
+        "count": 120,
+        "mean_ndcg": 0.7830082543507667,
+        "mean_recall": 0.9944444444444444
+      },
+      "keyword": {
+        "count": 120,
+        "mean_ndcg": 0.6685374926856272,
+        "mean_recall": 0.9111111111111111
+      },
+      "random": {
+        "count": 120,
+        "mean_ndcg": 0.016514028226085085,
+        "mean_recall": 0.03611111111111111
+      },
+      "tfidf": {
+        "count": 120,
+        "mean_ndcg": 0.7530947491192868,
+        "mean_recall": 0.9805555555555556
+      }
+    },
+    "editable_scores": {
+      "bm25": 0.761043341440378,
+      "hybrid": 0.7830082543507667,
+      "keyword": 0.6685374926856272,
+      "random": 0.016514028226085085,
+      "tfidf": 0.7530947491192868
+    },
+    "holdout": {
+      "bm25": {
+        "count": 80,
+        "mean_ndcg": 0.6907274880922605,
+        "mean_recall": 0.95
+      },
+      "hybrid": {
+        "count": 80,
+        "mean_ndcg": 0.7467011750960175,
+        "mean_recall": 1.0
+      },
+      "keyword": {
+        "count": 80,
+        "mean_ndcg": 0.5917632497723806,
+        "mean_recall": 0.8458333333333334
+      },
+      "random": {
+        "count": 80,
+        "mean_ndcg": 0.018789895164899328,
+        "mean_recall": 0.029166666666666667
+      },
+      "tfidf": {
+        "count": 80,
+        "mean_ndcg": 0.7339694896240568,
+        "mean_recall": 0.95
+      }
+    },
+    "holdout_scores": {
+      "bm25": 0.6907274880922605,
+      "hybrid": 0.7467011750960175,
+      "keyword": 0.5917632497723806,
+      "random": 0.018789895164899328,
+      "tfidf": 0.7339694896240568
+    }
+  },
+  "rejected_candidates": 2,
+  "removed": 3
+}

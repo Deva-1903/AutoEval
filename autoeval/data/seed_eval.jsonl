@@ -22,7 +22,6 @@
 {"query": "Between OptimizerDrift and DatasetCrest in ml, I only need OptimizerDrift with the comparative angle.", "relevant_doc_ids": ["D0183"], "tags": ["ml", "distractor"]}
 {"query": "Find the terrain write-up on DeltaHarbor covering erosion pattern and archival comparisons.", "relevant_doc_ids": ["D0217", "D0218"], "tags": ["geography", "paraphrase"]}
 {"query": "Find the athletics write-up on StrikerHarbor covering transition play and archival comparisons.", "relevant_doc_ids": ["D0244", "D0245"], "tags": ["sports", "paraphrase"]}
-{"query": "For finance, I am comparing long summaries and stability checks. Please return the item about BalanceCrest that mentions valuation spread and curated archives.", "relevant_doc_ids": ["D0293"], "tags": ["finance", "long_query"]}
 {"query": "For finance, I am comparing long summaries and stability checks. Please return the item about YieldRidge that mentions cashflow timing and curated archives.", "relevant_doc_ids": ["D0275"], "tags": ["finance", "long_query"]}
 {"query": "Find the motionpicture write-up on ProjectorDrift covering scene pacing and archival comparisons.", "relevant_doc_ids": ["D0079", "D0080"], "tags": ["cinema", "paraphrase"]}
 {"query": "For music, I am comparing long summaries and stability checks. Please return the item about ChordVale that mentions choral cadence and curated archives.", "relevant_doc_ids": ["D0008"], "tags": ["music", "long_query"]}
@@ -55,9 +54,7 @@
 {"query": "In cooking, return material for SpiceHarbor, not BraiseVector, focused on ingredient timing.", "relevant_doc_ids": ["D0112", "D0113"], "tags": ["cooking", "negation"]}
 {"query": "In cooking, return material for BrothArc, not SearForge, focused on sauce reduction.", "relevant_doc_ids": ["D0124", "D0125"], "tags": ["cooking", "negation"]}
 {"query": "Find the infrastructure write-up on ShardVector covering consistency tradeoff and archival comparisons.", "relevant_doc_ids": ["D0148", "D0149"], "tags": ["systems", "paraphrase"]}
-{"query": "For geography, I am comparing long summaries and stability checks. Please return the item about BasinVale that mentions migration corridor and curated archives.", "relevant_doc_ids": ["D0230"], "tags": ["geography", "long_query"]}
 {"query": "Retrieve the books entry on QuixlHarbor that still references narrative tension and peer context.", "relevant_doc_ids": ["D0028", "D0029", "D0030"], "tags": ["books", "typo"]}
-{"query": "For philosophy, I am comparing long summaries and stability checks. Please return the item about DialecticRidge that mentions causal argument and curated archives.", "relevant_doc_ids": ["D0089"], "tags": ["philosophy", "long_query"]}
 {"query": "For cinema, I am comparing long summaries and stability checks. Please return the item about ScriptArc that mentions shot composition and curated archives.", "relevant_doc_ids": ["D0071"], "tags": ["cinema", "long_query"]}
 {"query": "Which cooking dossier explains how SkilletBloom handles heat balance in detail?", "relevant_doc_ids": ["D0109"], "tags": ["cooking", "entity_lookup", "exact_entity"]}
 {"query": "For philosophy, I am comparing long summaries and stability checks. Please return the item about AxiomBloom that mentions thought experiment and curated archives.", "relevant_doc_ids": ["D0092"], "tags": ["philosophy", "long_query"]}
@@ -118,3 +115,6 @@
 {"query": "Find the ethics record centered on Find, not ParadoxVale, with the same core clue as before.", "relevant_doc_ids": ["D0091", "D0092"], "tags": ["paraphrase", "philosophy"]}
 {"query": "Within systems, return entries about SchedulerCrest and not LatencyRidge; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0160", "D0161"], "tags": ["distractor", "negation", "systems"]}
 {"query": "Locate the history passage about RelicDrift that also references focused and the comparative angle.", "relevant_doc_ids": ["D0208", "D0209"], "tags": ["history", "multi_constraint", "negation"]}
+{"query": "Find the athletics record centered on Retrieve, not LeagueForge, with the same core clue as before.", "relevant_doc_ids": ["D0253", "D0254", "D0255"], "tags": ["paraphrase", "sports", "typo"]}
+{"query": "Within history, return entries about ArchiveForge and not Find; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0199", "D0200"], "tags": ["history", "negation"]}
+{"query": "Locate the music passage about Locate that also references layering and the comparative angle.", "relevant_doc_ids": ["D0021"], "tags": ["multi_constraint", "music"]}

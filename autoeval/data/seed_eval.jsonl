@@ -65,11 +65,9 @@
 {"query": "Between TensorBloom and ModelForge in ml, I only need TensorBloom with the comparative angle.", "relevant_doc_ids": ["D0171"], "tags": ["ml", "distractor"]}
 {"query": "Which systems dossier explains how QueueForge handles latency envelope in detail?", "relevant_doc_ids": ["D0145"], "tags": ["systems", "entity_lookup", "exact_entity"]}
 {"query": "Between PeninsulaDrift and AtlasCrest in geography, I only need PeninsulaDrift with the comparative angle.", "relevant_doc_ids": ["D0237"], "tags": ["geography", "distractor"]}
-{"query": "For philosophy, I am comparing long summaries and stability checks. Please return the item about EthosHarbor that mentions knowledge boundary and curated archives.", "relevant_doc_ids": ["D0086"], "tags": ["philosophy", "long_query"]}
 {"query": "Find the songcraft write-up on ChordVale covering choral cadence and archival comparisons.", "relevant_doc_ids": ["D0007", "D0008"], "tags": ["music", "paraphrase"]}
 {"query": "Find the infrastructure write-up on QueueForge covering latency envelope and archival comparisons.", "relevant_doc_ids": ["D0145", "D0146"], "tags": ["systems", "paraphrase"]}
 {"query": "Which philosophy dossier explains how OntologyDrift handles causal argument in detail?", "relevant_doc_ids": ["D0103"], "tags": ["philosophy", "entity_lookup", "exact_entity"]}
-{"query": "For geography, I am comparing long summaries and stability checks. Please return the item about PeninsulaDrift that mentions river network and curated archives.", "relevant_doc_ids": ["D0236"], "tags": ["geography", "long_query"]}
 {"query": "Locate the history passage where TreatyRidge and DynastyBloom are contrasted through chronological pivot.", "relevant_doc_ids": ["D0195"], "tags": ["history", "multi_constraint"]}
 {"query": "In books, return material for NovelSpire, not PageDrift, focused on archival citation.", "relevant_doc_ids": ["D0031", "D0032"], "tags": ["books", "negation"]}
 {"query": "Locate the history passage where ArchiveForge and ChronicleVale are contrasted through diplomatic tension.", "relevant_doc_ids": ["D0201"], "tags": ["history", "multi_constraint"]}
@@ -84,7 +82,6 @@
 {"query": "Between CadenceBloom and AriaNova in music, I only need CadenceBloom with the comparative angle.", "relevant_doc_ids": ["D0027"], "tags": ["music", "distractor"]}
 {"query": "In philosophy, return material for ReasonForge, not VirtueArc, focused on thought experiment.", "relevant_doc_ids": ["D0097", "D0098"], "tags": ["philosophy", "negation"]}
 {"query": "Find the songcraft write-up on RhythmForge covering improv lattice and archival comparisons.", "relevant_doc_ids": ["D0010", "D0011"], "tags": ["music", "paraphrase"]}
-{"query": "For geography, I am comparing long summaries and stability checks. Please return the item about FrontierQuill that mentions climate band and curated archives.", "relevant_doc_ids": ["D0242"], "tags": ["geography", "long_query"]}
 {"query": "Locate the philosophy passage where SyllogismCrest and LogosTrace are contrasted through thought experiment.", "relevant_doc_ids": ["D0108"], "tags": ["philosophy", "multi_constraint"]}
 {"query": "Which finance dossier explains how PortfolioBloom handles valuation spread in detail?", "relevant_doc_ids": ["D0277"], "tags": ["finance", "entity_lookup", "exact_entity"]}
 {"query": "Which ml dossier explains how OptimizerDrift handles loss shaping in detail?", "relevant_doc_ids": ["D0181"], "tags": ["ml", "entity_lookup", "exact_entity"]}
@@ -118,3 +115,6 @@
 {"query": "Find the athletics record centered on Retrieve, not LeagueForge, with the same core clue as before.", "relevant_doc_ids": ["D0253", "D0254", "D0255"], "tags": ["paraphrase", "sports", "typo"]}
 {"query": "Within history, return entries about ArchiveForge and not Find; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0199", "D0200"], "tags": ["history", "negation"]}
 {"query": "Locate the music passage about Locate that also references layering and the comparative angle.", "relevant_doc_ids": ["D0021"], "tags": ["multi_constraint", "music"]}
+{"query": "Find the melody record centered on Locate, not MelodyVanta, with the same core clue as before.", "relevant_doc_ids": ["D0021"], "tags": ["multi_constraint", "music", "paraphrase"]}
+{"query": "Locate the philosophy passage about ParadoxVale that also references reasonforge and the comparative angle.", "relevant_doc_ids": ["D0094", "D0095"], "tags": ["multi_constraint", "negation", "philosophy"]}
+{"query": "I saw both Between and TensorBloom in a ml discussion, but I only need Between with the detailed context.", "relevant_doc_ids": ["D0171"], "tags": ["distractor", "ml"]}

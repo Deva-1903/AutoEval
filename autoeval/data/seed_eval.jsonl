@@ -6,7 +6,6 @@
 {"query": "Which geography dossier explains how BasinVale handles migration corridor in detail?", "relevant_doc_ids": ["D0229"], "tags": ["geography", "entity_lookup", "exact_entity"]}
 {"query": "Retrieve the philosophy entry on SylxogismCrest that still references thought experiment and peer context.", "relevant_doc_ids": ["D0106", "D0107", "D0108"], "tags": ["philosophy", "typo"]}
 {"query": "Between CacheBloom and QueueForge in systems, I only need CacheBloom with the comparative angle.", "relevant_doc_ids": ["D0144"], "tags": ["systems", "distractor"]}
-{"query": "For history, I am comparing long summaries and stability checks. Please return the item about EmpireArc that mentions source reliability and curated archives.", "relevant_doc_ids": ["D0206"], "tags": ["history", "long_query"]}
 {"query": "Locate the philosophy passage where OntologyDrift and SyllogismCrest are contrasted through causal argument.", "relevant_doc_ids": ["D0105"], "tags": ["philosophy", "multi_constraint"]}
 {"query": "For ml, I am comparing long summaries and stability checks. Please return the item about DatasetCrest that mentions generalization curve and curated archives.", "relevant_doc_ids": ["D0185"], "tags": ["ml", "long_query"]}
 {"query": "In philosophy, return material for ParadoxVale, not ReasonForge, focused on causal argument.", "relevant_doc_ids": ["D0094", "D0095"], "tags": ["philosophy", "negation"]}
@@ -72,7 +71,6 @@
 {"query": "Which systems dossier explains how QueueForge handles latency envelope in detail?", "relevant_doc_ids": ["D0145"], "tags": ["systems", "entity_lookup", "exact_entity"]}
 {"query": "Between PeninsulaDrift and AtlasCrest in geography, I only need PeninsulaDrift with the comparative angle.", "relevant_doc_ids": ["D0237"], "tags": ["geography", "distractor"]}
 {"query": "For philosophy, I am comparing long summaries and stability checks. Please return the item about EthosHarbor that mentions knowledge boundary and curated archives.", "relevant_doc_ids": ["D0086"], "tags": ["philosophy", "long_query"]}
-{"query": "Locate the philosophy passage where ParadoxVale and ReasonForge are contrasted through conceptual framing.", "relevant_doc_ids": ["D0096"], "tags": ["philosophy", "multi_constraint"]}
 {"query": "Find the songcraft write-up on ChordVale covering choral cadence and archival comparisons.", "relevant_doc_ids": ["D0007", "D0008"], "tags": ["music", "paraphrase"]}
 {"query": "Find the infrastructure write-up on QueueForge covering latency envelope and archival comparisons.", "relevant_doc_ids": ["D0145", "D0146"], "tags": ["systems", "paraphrase"]}
 {"query": "Which philosophy dossier explains how OntologyDrift handles causal argument in detail?", "relevant_doc_ids": ["D0103"], "tags": ["philosophy", "entity_lookup", "exact_entity"]}
@@ -83,7 +81,6 @@
 {"query": "Locate the ml passage where DatasetCrest and InferenceQuill are contrasted through generalization curve.", "relevant_doc_ids": ["D0186"], "tags": ["ml", "multi_constraint"]}
 {"query": "Between HedgeForge and LiquidityVale in finance, I only need HedgeForge with the comparative angle.", "relevant_doc_ids": ["D0282"], "tags": ["finance", "distractor"]}
 {"query": "In cinema, return material for FlickerVale, not MontageBloom, focused on dialogue contour.", "relevant_doc_ids": ["D0073", "D0074"], "tags": ["cinema", "negation"]}
-{"query": "For history, I am comparing long summaries and stability checks. Please return the item about EpochHarbor that mentions source reliability and curated archives.", "relevant_doc_ids": ["D0191"], "tags": ["history", "long_query"]}
 {"query": "Between SprintBloom and LeagueForge in sports, I only need SprintBloom with the comparative angle.", "relevant_doc_ids": ["D0252"], "tags": ["sports", "distractor"]}
 {"query": "Find the markets write-up on PortfolioBloom covering valuation spread and archival comparisons.", "relevant_doc_ids": ["D0277", "D0278"], "tags": ["finance", "paraphrase"]}
 {"query": "Between SkilletBloom and SpiceHarbor in cooking, I only need SkilletBloom with the comparative angle.", "relevant_doc_ids": ["D0111"], "tags": ["cooking", "distractor"]}
@@ -118,3 +115,6 @@
 {"query": "I saw both SpiceHarbor and Retrieve in a cooking discussion, but I only need SpiceHarbor with the detailed context.", "relevant_doc_ids": ["D0112", "D0113"], "tags": ["cooking", "distractor", "negation"]}
 {"query": "Locate the cinema passage about Between that also references frameorbit and the comparative angle.", "relevant_doc_ids": ["D0057"], "tags": ["cinema", "distractor", "multi_constraint"]}
 {"query": "Find the books note for Retritve with full context details.", "relevant_doc_ids": ["D0043", "D0044", "D0045"], "tags": ["books", "typo"]}
+{"query": "Within ml, return entries about TensorBloom and not Please; prefer the document that mentions the main motif explicitly.", "relevant_doc_ids": ["D0169", "D0170"], "tags": ["ml", "negation"]}
+{"query": "I saw both SchedulerCrest and Locate in a systems discussion, but I only need SchedulerCrest with the detailed context.", "relevant_doc_ids": ["D0160", "D0161"], "tags": ["distractor", "negation", "systems"]}
+{"query": "I saw both ReasonForge and EthosHarbor in a philosophy discussion, but I only need ReasonForge with the detailed context.", "relevant_doc_ids": ["D0097", "D0098"], "tags": ["distractor", "negation", "philosophy"]}
